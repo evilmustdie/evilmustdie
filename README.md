@@ -27,9 +27,13 @@
   </p> 
 
 
+<p align="center">
+<a href="https://github.com/evilmustdie/info">XTRA INFO</a>
+  </p> 
   <p align="center">
 <img src="https://64.media.tumblr.com/f7ee65d4e912b22eafeb5aa388d6db79/d006e87c8be1765b-2c/s540x810/bd61bbe290a05eb21ca265caa24dda705156304e.pnj" width="1000" />
   </p> 
+
 
   <p align="center">
 <img src="https://64.media.tumblr.com/1015efd56ad6f651ab21f2fe18f0e1ee/1cadfa1541d084f2-46/s540x810/f47a0adc652240c0f81e60e8cddb4e9cde9f9086.gifv" width="1000" height="100"/>
