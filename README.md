@@ -19,7 +19,7 @@
 <img src="https://64.media.tumblr.com/67e10cfc622e29ed122b731e0e762bc6/de1ccaffe8d295a3-64/s250x400/436a7a81e8ca4f589164f973d4c689553e302341.gifv" width="170" height="30"/> <img src="https://64.media.tumblr.com/c5129bb05f300ca9bc4f56ee93189926/ae83b7b8362e4704-9d/s250x400/7b688d6d992d70db31d5942a0f516918376ee62f.gifv" width="170" height="30"/>  <img src="https://64.media.tumblr.com/c92e1edb58a7ba1320d20b52f104dbe4/f31105e609eceb88-b5/s400x600/462bdf3a322e80d8d41f91a58c92004fe7c22105.webp" width="170" height="30"/>
   </p> 
   
-  <p align="center"> <b> 17 , it/he/she , eng , intersex + agender , fagdyke/gaybian + polyamorous freakazoid , some sort of bloodthirsty were-creature </b></p> 
+  <p align="center"> <b> 18 , it/he/she , eng , intersex + agender , fagdyke/gaybian + polyamorous freakazoid , some sort of bloodthirsty were-creature </b></p> 
     <p align="center"> if youre under 15 pls iwc. if we've spoken a couple times feel free to add me on discord @evilxisumer !! i luv ALL mcr ships and have no preference for any particular pairing, talk to me about your otp or whatever!! (not including waycest, strictly dni if you enjoy that thx) </p> 
 
 <p align="center">
